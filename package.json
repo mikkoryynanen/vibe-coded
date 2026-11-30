@@ -9,7 +9,7 @@
     "lint": "biome lint"
   },
   "dependencies": {
-    "openid-client": "^6.9.0",
+    "openid-client": "^6.9.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
